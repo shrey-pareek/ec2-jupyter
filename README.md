@@ -2,6 +2,21 @@
 
 Small demo project for spinning up Jupyter on EC2 and testing image display.
 
+## 0) Connect to EC2 via SSM and clone repo
+
+On your laptop, start an SSM shell session to the instance:
+
+```bash
+aws ssm start-session --target <INSTANCE_ID>
+```
+
+Inside that EC2 shell, clone and enter the project:
+
+```bash
+git clone https://github.com/shrey-pareek/ec2-jupyter.git
+cd ec2-jupyter
+```
+
 ## 1) On EC2: check existing Jupyter servers first
 
 ```bash
