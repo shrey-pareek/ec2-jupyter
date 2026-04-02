@@ -1,0 +1,16 @@
+[project]
+name = "ec2-jupyter-demo"
+version = "0.1.0"
+description = "Minimal EC2 Jupyter demo environment"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.30.1,<7",
+    "jupyterlab>=4.5.0,<5",
+    "matplotlib>=3.10.7,<4",
+    "notebook>=7.5.0,<8",
+    "numpy>=2.3.4,<3",
+    "pillow>=12.1.0,<13",
+]
+
+[tool.uv]
+package = false
