@@ -68,8 +68,8 @@ aws ssm start-session \
 Keep this session running. You should see `Waiting for connections...` which indicates you can not connect to the server.
 
 ```bash
-Starting session with SessionId: first.last-jsakdfs3234
-Port 8888 opened for sessionId first.last-jsakdfs3234.
+Starting session with SessionId: <SESSION_ID>
+Port 8888 opened for sessionId <SESSION_ID>.
 Waiting for connections.
 ```
 
@@ -84,7 +84,7 @@ You will see the following on the `ssm start-session` terminal
 ```bash
 Waiting for connections...
 
-Connection accepted for session [first.last-jsakdfs3234]
+Connection accepted for session [<SESSION_ID>]
 ```
 
 Use Safari if Chrome shows a blank `/lab` page.
